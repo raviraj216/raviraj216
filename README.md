@@ -194,7 +194,7 @@ Real-time parking slot allocation system with tracking and admin dashboard.
 
 ---
 
-## 📫 Connect With Me
+## 📫 Blog Website
 
 * 🌐 Website: https://blogkosh.com
 
