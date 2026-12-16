@@ -198,7 +198,6 @@ Real-time parking slot allocation system with tracking and admin dashboard.
 ## 📫 Connect With Me
 
 * 🌐 Website: https://blogkosh.com
-* 📧 Email: [mraviraj7@gmail.com](mailto:mraviraj7@gmail.com)
 
 ---
 
